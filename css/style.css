@@ -266,10 +266,14 @@ filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#54d0dd', end
 #publication h3 {
 	color: #ffffff;
 }
-#publication ol {
-	color: #ffffff;
+#publication ol,
+#presentation ol,
+.venue-name {
 	font-family: 'Times New Roman', Times, serif;
 	font-size: 16px;
+}
+#publication ol {
+	color: #ffffff;
 }
 
 /* presentation Section */
@@ -290,8 +294,6 @@ filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#54d0dd', end
 }
 #presentation ol {
 	color: #414a52;
-	font-family: 'Times New Roman', Times, serif;
-	font-size: 16px;
 }
 
 /* others Section */
